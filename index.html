@@ -1,0 +1,3946 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>张小珺播客归档</title>
+    <style>
+        :root {
+            --bg-color: #f9fafb;
+            --card-bg: #ffffff;
+            --text-main: #111827;
+            --text-secondary: #6b7280;
+            --accent: #8b5cf6; /* Podwise purple-ish */
+            --border: #e5e7eb;
+            --hover: #f3f4f6;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.5;
+            margin: 0;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .header {
+            margin-bottom: 40px;
+            text-align: left;
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 20px;
+        }
+        
+        .header h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin: 0 0 10px 0;
+            letter-spacing: -0.02em;
+        }
+        
+        .header p {
+            color: var(--text-secondary);
+            margin: 0;
+            font-size: 1.1rem;
+        }
+        
+        .episode-card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 24px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05), 0 1px 2px rgba(0,0,0,0.06);
+            border: 1px solid var(--border);
+            display: flex;
+            gap: 24px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        
+        .episode-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        
+        .cover-wrapper {
+            flex-shrink: 0;
+            width: 160px;
+            height: 160px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            background: #f3f4f6;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .cover-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .cover-placeholder {
+            font-size: 2rem;
+            color: #d1d5db;
+        }
+        
+        .content {
+            flex: 1;
+            min-width: 0;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .meta-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.875rem;
+            color: var(--text-secondary);
+            margin-bottom: 12px;
+            font-weight: 500;
+        }
+        
+        .date-badge {
+            background: #f3f4f6;
+            padding: 2px 8px;
+            border-radius: 4px;
+            color: #4b5563;
+        }
+        
+        h2 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin: 0 0 16px 0;
+            color: var(--text-main);
+            line-height: 1.4;
+        }
+        
+        .player-wrapper {
+            margin-top: auto;
+            background: #f9fafb;
+            padding: 12px;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+        }
+        
+        audio {
+            width: 100%;
+            height: 36px;
+        }
+        
+        .actions {
+            margin-top: 16px;
+            display: flex;
+            gap: 12px;
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            padding: 6px 12px;
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.875rem;
+            font-weight: 500;
+            transition: all 0.2s;
+        }
+        
+        .btn:hover {
+            background: var(--hover);
+            color: var(--text-main);
+            border-color: #d1d5db;
+        }
+        
+        @media (max-width: 640px) {
+            .episode-card {
+                flex-direction: column;
+            }
+            .cover-wrapper {
+                width: 100%;
+                height: auto;
+                aspect-ratio: 1/1;
+                max-width: 200px;
+                margin: 0 auto;
+            }
+            .header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>张小珺商业访谈录</h1>
+            <p>Archive • 134 Episodes</p>
+        </div>
+        
+        <div id="content">
+            
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/6976bdf0ef1cf272a76fa9f3.png" alt="131. 印奇出任阶跃星辰董事长的访谈：聪明人的诱惑、取舍、超长链路残酷淘汰赛、阶跃函数和超多元方程" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 26 Jan 2026 01:30:13 GMT</span>
+                    <span>• ID: 6976bdf0ef1cf272a76fa9f3</span>
+                </div>
+                <h2>131. 印奇出任阶跃星辰董事长的访谈：聪明人的诱惑、取舍、超长链路残酷淘汰赛、阶跃函数和超多元方程</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/131 印奇出任阶跃星辰董事长的访谈聪明人的诱惑取舍超长链路残酷淘汰赛阶跃函数和超多元方程.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/6976bdf0ef1cf272a76fa9f3?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/6970c1e0109824f9e1c60e7a.png" alt="130. 张月光创业两年首次访谈：妙鸭不是AI Native产品、流程到上下文设计、One Way Door和乙女游戏" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Thu, 22 Jan 2026 00:00:00 GMT</span>
+                    <span>• ID: 6970c1e0109824f9e1c60e7a</span>
+                </div>
+                <h2>130. 张月光创业两年首次访谈：妙鸭不是AI Native产品、流程到上下文设计、One Way Door和乙女游戏</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/130 张月光创业两年首次访谈妙鸭不是AI Native产品流程到上下文设计One Way Door和乙女游戏.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/6970c1e0109824f9e1c60e7a?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/695f008dc1e012a7abf0be09.png" alt="129. 全球大模型第一股的上市访谈，和智谱CEO张鹏聊：敢问路在何方？" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Thu, 08 Jan 2026 01:09:14 GMT</span>
+                    <span>• ID: 695f008dc1e012a7abf0be09</span>
+                </div>
+                <h2>129. 全球大模型第一股的上市访谈，和智谱CEO张鹏聊：敢问路在何方？</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/129 全球大模型第一股的上市访谈和智谱CEO张鹏聊敢问路在何方.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/695f008dc1e012a7abf0be09?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/695331cb2db086f897b50ea9.png" alt="128. Manus决定出售前最后的访谈：啊，这奇幻的2025年漂流啊…" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Tue, 30 Dec 2025 02:41:23 GMT</span>
+                    <span>• ID: 695331cb2db086f897b50ea9</span>
+                </div>
+                <h2>128. Manus决定出售前最后的访谈：啊，这奇幻的2025年漂流啊…</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/128 Manus决定出售前最后的访谈啊这奇幻的2025年漂流啊.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/695331cb2db086f897b50ea9?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/694bbc49d996dd7bfddeecbf.png" alt="127. 大模型季报跨年对谈：和广密预言一场AI War、两大联盟和第三个范式Online Learning" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Wed, 24 Dec 2025 23:00:00 GMT</span>
+                    <span>• ID: 694bbc49d996dd7bfddeecbf</span>
+                </div>
+                <h2>127. 大模型季报跨年对谈：和广密预言一场AI War、两大联盟和第三个范式Online Learning</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/127 大模型季报跨年对谈和广密预言一场AI War两大联盟和第三个范式Online Learning.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/694bbc49d996dd7bfddeecbf?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/694795da9f70e5d6b371d207.png" alt="126. 和红杉郑庆生聊：经济史的流量革命、人类行为模式的不可预期，与创始人性格" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sun, 21 Dec 2025 23:00:00 GMT</span>
+                    <span>• ID: 694795da9f70e5d6b371d207</span>
+                </div>
+                <h2>126. 和红杉郑庆生聊：经济史的流量革命、人类行为模式的不可预期，与创始人性格</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/126 和红杉郑庆生聊经济史的流量革命人类行为模式的不可预期与创始人性格.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/694795da9f70e5d6b371d207?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/694180874c65abaff3576bc4.png" alt="125. 与Altimeter合伙人Freda聊：下注OpenAI、Robinhood往事，美国资本坏小孩、算盘与泡沫" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Tue, 16 Dec 2025 23:00:00 GMT</span>
+                    <span>• ID: 694180874c65abaff3576bc4</span>
+                </div>
+                <h2>125. 与Altimeter合伙人Freda聊：下注OpenAI、Robinhood往事，美国资本坏小孩、算盘与泡沫</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/125 与Altimeter合伙人Freda聊下注OpenAIRobinhood往事美国资本坏小孩算盘与泡沫.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/694180874c65abaff3576bc4?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/693d7c172a383da167ecfcde.png" alt="124. 年终对话【站在2025年之外】和戴雨森聊2026年预期、The Year of R、回调、我们如何下注" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sat, 13 Dec 2025 23:00:00 GMT</span>
+                    <span>• ID: 693d7c172a383da167ecfcde</span>
+                </div>
+                <h2>124. 年终对话【站在2025年之外】和戴雨森聊2026年预期、The Year of R、回调、我们如何下注</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/124 年终对话站在2025年之外和戴雨森聊2026年预期The Year of R回调我们如何下注.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/693d7c172a383da167ecfcde?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/693bc72b37f52a644e8e2550.png" alt="123. 对ONE2X创始人王冠3小时访谈：生成系统、没有中间商赚差价、内容平台的权力分配" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Fri, 12 Dec 2025 08:03:38 GMT</span>
+                    <span>• ID: 693bc72b37f52a644e8e2550</span>
+                </div>
+                <h2>123. 对ONE2X创始人王冠3小时访谈：生成系统、没有中间商赚差价、内容平台的权力分配</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/123 对ONE2X创始人王冠3小时访谈生成系统没有中间商赚差价内容平台的权力分配.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/693bc72b37f52a644e8e2550?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/693834013fec3166cf262bd0.png" alt="122. 朱啸虎现实主义故事的第三次连载：人工智能的盛筵与泡泡" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Tue, 09 Dec 2025 14:42:24 GMT</span>
+                    <span>• ID: 693834013fec3166cf262bd0</span>
+                </div>
+                <h2>122. 朱啸虎现实主义故事的第三次连载：人工智能的盛筵与泡泡</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/122 朱啸虎现实主义故事的第三次连载人工智能的盛筵与泡泡.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/693834013fec3166cf262bd0?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/692965c0ba2292550f3551f7.png" alt="121. 对DeepMind谭捷的访谈：机器人、跨本体、世界模型、Gemini Robotics 1.5和Google" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Fri, 28 Nov 2025 09:17:21 GMT</span>
+                    <span>• ID: 692965c0ba2292550f3551f7</span>
+                </div>
+                <h2>121. 对DeepMind谭捷的访谈：机器人、跨本体、世界模型、Gemini Robotics 1.5和Google</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/121 对DeepMind谭捷的访谈机器人跨本体世界模型Gemini Robotics 15和Google.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/692965c0ba2292550f3551f7?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/691c3670cbba038b421f74a4.png" alt="120. 小鹏新上任的刘先明首次访谈：Language是毒药、拆掉L、简单即美、换帅、小鹏的AI转型" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Tue, 18 Nov 2025 09:06:48 GMT</span>
+                    <span>• ID: 691c3670cbba038b421f74a4</span>
+                </div>
+                <h2>120. 小鹏新上任的刘先明首次访谈：Language是毒药、拆掉L、简单即美、换帅、小鹏的AI转型</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/120 小鹏新上任的刘先明首次访谈Language是毒药拆掉L简单即美换帅小鹏的AI转型.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/691c3670cbba038b421f74a4?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/6908b9c80ceab2a71c48668c.png" alt="119. Kimi Linear、Minimax M2？和杨松琳考古算法变种史，并预演未来架构改进方案" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 03 Nov 2025 23:00:00 GMT</span>
+                    <span>• ID: 6908b9c80ceab2a71c48668c</span>
+                </div>
+                <h2>119. Kimi Linear、Minimax M2？和杨松琳考古算法变种史，并预演未来架构改进方案</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/119 Kimi LinearMinimax M2和杨松琳考古算法变种史并预演未来架构改进方案.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/6908b9c80ceab2a71c48668c?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/6902c5f7abb5e1cf581296be.png" alt="118. 对李想的第二次3小时访谈：CEO大模型、MoE、梁文锋、VLA、能量、记忆、对抗人性、亲密关系、人类的智慧" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Thu, 30 Oct 2025 02:30:16 GMT</span>
+                    <span>• ID: 6902c5f7abb5e1cf581296be</span>
+                </div>
+                <h2>118. 对李想的第二次3小时访谈：CEO大模型、MoE、梁文锋、VLA、能量、记忆、对抗人性、亲密关系、人类的智慧</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/118 对李想的第二次3小时访谈CEO大模型MoE梁文锋VLA能量记忆对抗人性亲密关系人类的智慧.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/6902c5f7abb5e1cf581296be?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/68ff9d1b083a71a4eb86c52c.png" alt="117. 开源一段论文探索之旅：模型范式、Infra和数据、语言、多模态的完整变迁史" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Tue, 28 Oct 2025 02:33:03 GMT</span>
+                    <span>• ID: 68ff9d1b083a71a4eb86c52c</span>
+                </div>
+                <h2>117. 开源一段论文探索之旅：模型范式、Infra和数据、语言、多模态的完整变迁史</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/117 开源一段论文探索之旅模型范式Infra和数据语言多模态的完整变迁史.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/68ff9d1b083a71a4eb86c52c?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/68e739885c560a4105a1de3a.png" alt="116. 吴明辉口述19年史：漫长的沉浮、痛苦急转、企业级Agentic Model、现实世界的数值游戏、IPO" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Thu, 09 Oct 2025 05:55:18 GMT</span>
+                    <span>• ID: 68e739885c560a4105a1de3a</span>
+                </div>
+                <h2>116. 吴明辉口述19年史：漫长的沉浮、痛苦急转、企业级Agentic Model、现实世界的数值游戏、IPO</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/116 吴明辉口述19年史漫长的沉浮痛苦急转企业级Agentic Model现实世界的数值游戏IPO.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/68e739885c560a4105a1de3a?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/68c29ca12c82c9dccadba127.png" alt="115. 对OpenAI姚顺雨3小时访谈：6年Agent研究、人与系统、吞噬的边界、既单极又多元的世界" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Thu, 11 Sep 2025 10:03:20 GMT</span>
+                    <span>• ID: 68c29ca12c82c9dccadba127</span>
+                </div>
+                <h2>115. 对OpenAI姚顺雨3小时访谈：6年Agent研究、人与系统、吞噬的边界、既单极又多元的世界</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/115 对OpenAI姚顺雨3小时访谈6年Agent研究人与系统吞噬的边界既单极又多元的世界.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/68c29ca12c82c9dccadba127?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/68bbbde097178f08ee8800de.png" alt="114. 与殷一、欧迪聊聊萨洛蒙：中国意外的增长阀门、小众越野跑与少女故事" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sat, 06 Sep 2025 05:06:35 GMT</span>
+                    <span>• ID: 68bbbde097178f08ee8800de</span>
+                </div>
+                <h2>114. 与殷一、欧迪聊聊萨洛蒙：中国意外的增长阀门、小众越野跑与少女故事</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/114 与殷一欧迪聊聊萨洛蒙中国意外的增长阀门小众越野跑与少女故事.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/68bbbde097178f08ee8800de?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/68ae86d18ce45d46d49c4d50.png" alt="113. 和杨植麟时隔1年的对话：K2、Agentic LLM、缸中之脑和“站在无限的开端”" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Wed, 27 Aug 2025 04:21:01 GMT</span>
+                    <span>• ID: 68ae86d18ce45d46d49c4d50</span>
+                </div>
+                <h2>113. 和杨植麟时隔1年的对话：K2、Agentic LLM、缸中之脑和“站在无限的开端”</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/113 和杨植麟时隔1年的对话K2Agentic LLM缸中之脑和站在无限的开端.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/68ae86d18ce45d46d49c4d50?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/68a370be293471fed447c691.png" alt="112. 和广密聊大模型季报：分化与收敛、全家桶与垂直整合、L4体验与挖矿窗口" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 18 Aug 2025 23:00:00 GMT</span>
+                    <span>• ID: 68a370be293471fed447c691</span>
+                </div>
+                <h2>112. 和广密聊大模型季报：分化与收敛、全家桶与垂直整合、L4体验与挖矿窗口</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/112 和广密聊大模型季报分化与收敛全家桶与垂直整合L4体验与挖矿窗口.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/68a370be293471fed447c691?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/6894bd22638b0158797c2fc5.png" alt="111. 李一帆口述激光雷达11年创业史：你仔细想行业的机会来自哪？是国家、民族的机会" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Thu, 07 Aug 2025 23:00:00 GMT</span>
+                    <span>• ID: 6894bd22638b0158797c2fc5</span>
+                </div>
+                <h2>111. 李一帆口述激光雷达11年创业史：你仔细想行业的机会来自哪？是国家、民族的机会</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/111 李一帆口述激光雷达11年创业史你仔细想行业的机会来自哪是国家民族的机会.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/6894bd22638b0158797c2fc5?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/6889da698e06fe8de77116a9.png" alt="110. 逐段讲解Kimi K2报告并对照ChatGPT Agent、Qwen3-Coder等：“系统工程的力量”" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Wed, 30 Jul 2025 08:42:36 GMT</span>
+                    <span>• ID: 6889da698e06fe8de77116a9</span>
+                </div>
+                <h2>110. 逐段讲解Kimi K2报告并对照ChatGPT Agent、Qwen3-Coder等：“系统工程的力量”</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/110 逐段讲解Kimi K2报告并对照ChatGPT AgentQwen3-Coder等系统工程的力量.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/6889da698e06fe8de77116a9?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/68767e4c93fd2d72b8607c80.png" alt="109. 机器人遭遇数据荒？与谢晨聊：仿真与合成数据、Meta天价收购和Alexandr Wang" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Tue, 15 Jul 2025 23:00:00 GMT</span>
+                    <span>• ID: 68767e4c93fd2d72b8607c80</span>
+                </div>
+                <h2>109. 机器人遭遇数据荒？与谢晨聊：仿真与合成数据、Meta天价收购和Alexandr Wang</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/109 机器人遭遇数据荒与谢晨聊仿真与合成数据Meta天价收购和Alexandr Wang.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/68767e4c93fd2d72b8607c80?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/686b8c0560f8f77d404338cd.png" alt="108. 余凯口述30年史：世界不止刀光剑影，是一部人来人往的江湖故事" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 07 Jul 2025 23:00:00 GMT</span>
+                    <span>• ID: 686b8c0560f8f77d404338cd</span>
+                </div>
+                <h2>108. 余凯口述30年史：世界不止刀光剑影，是一部人来人往的江湖故事</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/108 余凯口述30年史世界不止刀光剑影是一部人来人往的江湖故事.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/686b8c0560f8f77d404338cd?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/685f7581bef90978ec4cf3c0.png" alt="107. 和梦秋的catch-up：创投挺无聊，也聊聊旅行读书和女性主义" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sun, 29 Jun 2025 23:00:00 GMT</span>
+                    <span>• ID: 685f7581bef90978ec4cf3c0</span>
+                </div>
+                <h2>107. 和梦秋的catch-up：创投挺无聊，也聊聊旅行读书和女性主义</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/107 和梦秋的catch-up创投挺无聊也聊聊旅行读书和女性主义.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/685f7581bef90978ec4cf3c0?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/6857f2174abe6e29cb65d76e.png" alt="106. 和王鹤聊，具身智能的学术边缘史和资本轰炸后的人为乱象" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sun, 22 Jun 2025 23:00:00 GMT</span>
+                    <span>• ID: 6857f2174abe6e29cb65d76e</span>
+                </div>
+                <h2>106. 和王鹤聊，具身智能的学术边缘史和资本轰炸后的人为乱象</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/106 和王鹤聊具身智能的学术边缘史和资本轰炸后的人为乱象.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/6857f2174abe6e29cb65d76e?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/68541e1d2a38b4d97984bf79.png" alt="105. 和奔驰王忻聊，产业大转折下的德国汽车、话语权和技术battle" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Thu, 19 Jun 2025 23:00:00 GMT</span>
+                    <span>• ID: 68541e1d2a38b4d97984bf79</span>
+                </div>
+                <h2>105. 和奔驰王忻聊，产业大转折下的德国汽车、话语权和技术battle</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/105 和奔驰王忻聊产业大转折下的德国汽车话语权和技术battle.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/68541e1d2a38b4d97984bf79?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/684e9b364abe6e29cb3840c0.png" alt="104. 和Rokid祝铭明聊，吴妈、阿里、硬件创业黑森林的第11年" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sun, 15 Jun 2025 23:00:00 GMT</span>
+                    <span>• ID: 684e9b364abe6e29cb3840c0</span>
+                </div>
+                <h2>104. 和Rokid祝铭明聊，吴妈、阿里、硬件创业黑森林的第11年</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/104 和Rokid祝铭明聊吴妈阿里硬件创业黑森林的第11年.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/684e9b364abe6e29cb3840c0?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/68455e0a6dbe9284e75c6fbf.png" alt="103. Lovart创始人陈冕复盘应用创业这两年：这一刻就是好爽啊！！哈哈哈哈哈" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sun, 08 Jun 2025 23:00:00 GMT</span>
+                    <span>• ID: 68455e0a6dbe9284e75c6fbf</span>
+                </div>
+                <h2>103. Lovart创始人陈冕复盘应用创业这两年：这一刻就是好爽啊！！哈哈哈哈哈</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/103 Lovart创始人陈冕复盘应用创业这两年这一刻就是好爽啊哈哈哈哈哈.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/68455e0a6dbe9284e75c6fbf?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/683d2ceb38dcc57c641a7d0f.png" alt="102. 和张祥雨聊，多模态研究的挣扎史和未来两年的2个“GPT-4时刻”" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 02 Jun 2025 23:00:00 GMT</span>
+                    <span>• ID: 683d2ceb38dcc57c641a7d0f</span>
+                </div>
+                <h2>102. 和张祥雨聊，多模态研究的挣扎史和未来两年的2个“GPT-4时刻”</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/102 和张祥雨聊多模态研究的挣扎史和未来两年的2个GPT-4时刻.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/683d2ceb38dcc57c641a7d0f?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/68372c9631215eb5063bcdb1.png" alt="101. 对YouWare创始人明超平3小时访谈：今天Agent像大猩猩刚拿起一根烧火棍" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Wed, 28 May 2025 23:30:00 GMT</span>
+                    <span>• ID: 68372c9631215eb5063bcdb1</span>
+                </div>
+                <h2>101. 对YouWare创始人明超平3小时访谈：今天Agent像大猩猩刚拿起一根烧火棍</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/101 对YouWare创始人明超平3小时访谈今天Agent像大猩猩刚拿起一根烧火棍.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/68372c9631215eb5063bcdb1?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/68300e93fcbc2e206b58eb2b.png" alt="100. 对话奔驰全球CEO康林松：转型期CEO和转型之中的139岁奔驰" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Fri, 23 May 2025 08:11:18 GMT</span>
+                    <span>• ID: 68300e93fcbc2e206b58eb2b</span>
+                </div>
+                <h2>100. 对话奔驰全球CEO康林松：转型期CEO和转型之中的139岁奔驰</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/100 对话奔驰全球CEO康林松转型期CEO和转型之中的139岁奔驰.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/68300e93fcbc2e206b58eb2b?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/680cd1378aed253fa3a5736b.png" alt="99. 对能量奇点创始人杨钊3小时访谈：人类驯服可控核聚变还有多少路程？" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 28 Apr 2025 00:00:00 GMT</span>
+                    <span>• ID: 680cd1378aed253fa3a5736b</span>
+                </div>
+                <h2>99. 对能量奇点创始人杨钊3小时访谈：人类驯服可控核聚变还有多少路程？</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/99 对能量奇点创始人杨钊3小时访谈人类驯服可控核聚变还有多少路程.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/680cd1378aed253fa3a5736b?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/67f28c6e0decaeb0943fb14a.png" alt="98. 逐篇讲解机器人基座模型和VLA经典论文——“人就是最智能的VLA”" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sun, 06 Apr 2025 23:00:00 GMT</span>
+                    <span>• ID: 67f28c6e0decaeb0943fb14a</span>
+                </div>
+                <h2>98. 逐篇讲解机器人基座模型和VLA经典论文——“人就是最智能的VLA”</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/98 逐篇讲解机器人基座模型和VLA经典论文人就是最智能的VLA.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/67f28c6e0decaeb0943fb14a?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/67e9614b8eecdbeb601ac5fe.png" alt="97. 25年Q1大模型季报：和广密聊当下最大非共识、AGI的主线与主峰" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sun, 30 Mar 2025 23:00:00 GMT</span>
+                    <span>• ID: 67e9614b8eecdbeb601ac5fe</span>
+                </div>
+                <h2>97. 25年Q1大模型季报：和广密聊当下最大非共识、AGI的主线与主峰</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/97 25年Q1大模型季报和广密聊当下最大非共识AGI的主线与主峰.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/67e9614b8eecdbeb601ac5fe?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/67d59d8fe924d4525ad9feb8.png" alt="96. 和郎咸朋聊，自动驾驶10年演进史、关键技术细节和特斯拉" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sun, 16 Mar 2025 23:00:00 GMT</span>
+                    <span>• ID: 67d59d8fe924d4525ad9feb8</span>
+                </div>
+                <h2>96. 和郎咸朋聊，自动驾驶10年演进史、关键技术细节和特斯拉</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/96 和郎咸朋聊自动驾驶10年演进史关键技术细节和特斯拉.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/67d59d8fe924d4525ad9feb8?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/67c3d80fb0167b8db9e3ec0f.png" alt="95. 对Manus创始人肖弘的3小时访谈：世界不是线性外推，做博弈中的重要变量" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sun, 02 Mar 2025 23:00:00 GMT</span>
+                    <span>• ID: 67c3d80fb0167b8db9e3ec0f</span>
+                </div>
+                <h2>95. 对Manus创始人肖弘的3小时访谈：世界不是线性外推，做博弈中的重要变量</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/95 对Manus创始人肖弘的3小时访谈世界不是线性外推做博弈中的重要变量.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/67c3d80fb0167b8db9e3ec0f?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/67bb3696606e5c5940533ef4.png" alt="94. 逐篇讲解DeepSeek、Kimi、MiniMax注意力机制新论文——“硬件上的暴力美学”" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sun, 23 Feb 2025 23:00:00 GMT</span>
+                    <span>• ID: 67bb3696606e5c5940533ef4</span>
+                </div>
+                <h2>94. 逐篇讲解DeepSeek、Kimi、MiniMax注意力机制新论文——“硬件上的暴力美学”</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/94 逐篇讲解DeepSeekKimiMiniMax注意力机制新论文硬件上的暴力美学.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/67bb3696606e5c5940533ef4?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/67b5cca905a90dfd0d8a547a.png" alt="93. 离开字节、MiniMax的张前川，发出AGI对人类威胁的预警" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Thu, 20 Feb 2025 23:00:00 GMT</span>
+                    <span>• ID: 67b5cca905a90dfd0d8a547a</span>
+                </div>
+                <h2>93. 离开字节、MiniMax的张前川，发出AGI对人类威胁的预警</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/93 离开字节MiniMax的张前川发出AGI对人类威胁的预警.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/67b5cca905a90dfd0d8a547a?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/67b2b786606e5c5940eeb4ce.png" alt="92. 和张亚勤院士聊，意识、寿命、机器人、生物智能和物种的延伸" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 17 Feb 2025 08:47:14 GMT</span>
+                    <span>• ID: 67b2b786606e5c5940eeb4ce</span>
+                </div>
+                <h2>92. 和张亚勤院士聊，意识、寿命、机器人、生物智能和物种的延伸</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/92 和张亚勤院士聊意识寿命机器人生物智能和物种的延伸.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/67b2b786606e5c5940eeb4ce?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/67aacd6b247d51713cedbeda.png" alt="91. 逐篇讲解DeepSeek关键9篇论文及创新点——“勇敢者的游戏”" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Tue, 11 Feb 2025 04:41:27 GMT</span>
+                    <span>• ID: 67aacd6b247d51713cedbeda</span>
+                </div>
+                <h2>91. 逐篇讲解DeepSeek关键9篇论文及创新点——“勇敢者的游戏”</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/91 逐篇讲解DeepSeek关键9篇论文及创新点勇敢者的游戏.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/67aacd6b247d51713cedbeda?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/67a5a740d74435e4a39e38df.png" alt="90. 朱啸虎又来了：中国现实主义AIGC故事的1周年连载" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Fri, 07 Feb 2025 09:47:22 GMT</span>
+                    <span>• ID: 67a5a740d74435e4a39e38df</span>
+                </div>
+                <h2>90. 朱啸虎又来了：中国现实主义AIGC故事的1周年连载</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/90 朱啸虎又来了中国现实主义AIGC故事的1周年连载.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/67a5a740d74435e4a39e38df?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/67a1b697247d51713c868367.png" alt="89. 逐句讲解DeepSeek-R1、Kimi K1.5、OpenAI o1技术报告——“最优美的算法最干净”" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Tue, 04 Feb 2025 06:56:32 GMT</span>
+                    <span>• ID: 67a1b697247d51713c868367</span>
+                </div>
+                <h2>89. 逐句讲解DeepSeek-R1、Kimi K1.5、OpenAI o1技术报告——“最优美的算法最干净”</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/89 逐句讲解DeepSeek-R1Kimi K15OpenAI o1技术报告最优美的算法最干净.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/67a1b697247d51713c868367?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/6793cf0dd74435e4a39ac95f.png" alt="88. 和吴翼技术解读OpenAI Operator：推理从抽象世界走向物理世界的开端" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Fri, 24 Jan 2025 23:00:00 GMT</span>
+                    <span>• ID: 6793cf0dd74435e4a39ac95f</span>
+                </div>
+                <h2>88. 和吴翼技术解读OpenAI Operator：推理从抽象世界走向物理世界的开端</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/88 和吴翼技术解读OpenAI Operator推理从抽象世界走向物理世界的开端.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/6793cf0dd74435e4a39ac95f?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/67769bd815a5fd520e8fa318.png" alt="87. 对李想的3小时访谈（播客版）：宅男、AI、家庭、游戏和天梯" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Thu, 02 Jan 2025 14:18:49 GMT</span>
+                    <span>• ID: 67769bd815a5fd520e8fa318</span>
+                </div>
+                <h2>87. 对李想的3小时访谈（播客版）：宅男、AI、家庭、游戏和天梯</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/87 对李想的3小时访谈播客版宅男AI家庭游戏和天梯.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/67769bd815a5fd520e8fa318?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/6766a52a15a5fd520e6c86a9.png" alt="86. 大模型季报年终特辑：和广密预言LLM产品超越Google之路" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sun, 22 Dec 2024 00:00:00 GMT</span>
+                    <span>• ID: 6766a52a15a5fd520e6c86a9</span>
+                </div>
+                <h2>86. 大模型季报年终特辑：和广密预言LLM产品超越Google之路</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/86 大模型季报年终特辑和广密预言LLM产品超越Google之路.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/6766a52a15a5fd520e6c86a9?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/675e74df84447b1bd0f8d4a4.png" alt="85. 与总统竞选成员聊，总统候选人与美国叙事如何PMF？" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sun, 15 Dec 2024 23:00:00 GMT</span>
+                    <span>• ID: 675e74df84447b1bd0f8d4a4</span>
+                </div>
+                <h2>85. 与总统竞选成员聊，总统候选人与美国叙事如何PMF？</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/85 与总统竞选成员聊总统候选人与美国叙事如何PMF.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/675e74df84447b1bd0f8d4a4?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/6757a344bdb9877a97a4f354.png" alt="84. 融了近4亿的AI创业者在干嘛？岂凡超的第一次访谈" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Tue, 10 Dec 2024 02:23:51 GMT</span>
+                    <span>• ID: 6757a344bdb9877a97a4f354</span>
+                </div>
+                <h2>84. 融了近4亿的AI创业者在干嘛？岂凡超的第一次访谈</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/84 融了近4亿的AI创业者在干嘛岂凡超的第一次访谈.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/6757a344bdb9877a97a4f354?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/67506051fcfd398727d20b74.png" alt="83. 黄仁勋和3万亿美元英伟达是如何炼成的？" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Wed, 04 Dec 2024 14:17:47 GMT</span>
+                    <span>• ID: 67506051fcfd398727d20b74</span>
+                </div>
+                <h2>83. 黄仁勋和3万亿美元英伟达是如何炼成的？</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/83 黄仁勋和3万亿美元英伟达是如何炼成的.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/67506051fcfd398727d20b74?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/6744818a8d1233fb0df4d418.png" alt="82. 和以太坊Vitalik Buterin聊：LLM的权力、技术哲学观与猫" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 25 Nov 2024 23:00:00 GMT</span>
+                    <span>• ID: 6744818a8d1233fb0df4d418</span>
+                </div>
+                <h2>82. 和以太坊Vitalik Buterin聊：LLM的权力、技术哲学观与猫</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/82 和以太坊Vitalik Buterin聊LLM的权力技术哲学观与猫.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/6744818a8d1233fb0df4d418?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/6730aa0bf373fe5d4d215d0c.png" alt="81. 和李开复聊聊：如果美国形成AGI霸权，我们应该怎么办？" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sun, 10 Nov 2024 23:00:00 GMT</span>
+                    <span>• ID: 6730aa0bf373fe5d4d215d0c</span>
+                </div>
+                <h2>81. 和李开复聊聊：如果美国形成AGI霸权，我们应该怎么办？</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/81 和李开复聊聊如果美国形成AGI霸权我们应该怎么办.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/6730aa0bf373fe5d4d215d0c?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/6722160b33c798676f27f085.png" alt="80. 和知乎周源聊，社会化编辑部、孤独的悖论、AI与宿命" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Thu, 31 Oct 2024 10:00:00 GMT</span>
+                    <span>• ID: 6722160b33c798676f27f085</span>
+                </div>
+                <h2>80. 和知乎周源聊，社会化编辑部、孤独的悖论、AI与宿命</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/80 和知乎周源聊社会化编辑部孤独的悖论AI与宿命.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/6722160b33c798676f27f085?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/670b9afadb2cf82757d9ebec.png" alt="79. 特斯拉股价跌了，Uber却涨了？漫谈特斯拉Robotaxi大会" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sun, 13 Oct 2024 10:03:37 GMT</span>
+                    <span>• ID: 670b9afadb2cf82757d9ebec</span>
+                </div>
+                <h2>79. 特斯拉股价跌了，Uber却涨了？漫谈特斯拉Robotaxi大会</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/79 特斯拉股价跌了Uber却涨了漫谈特斯拉Robotaxi大会.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/670b9afadb2cf82757d9ebec?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/66f92da981cdab3a93e892a7.png" alt="78. 从蒸汽机到无人驾驶5｜谈谈自动驾驶创投过山车这8年" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Tue, 08 Oct 2024 03:00:00 GMT</span>
+                    <span>• ID: 66f92da981cdab3a93e892a7</span>
+                </div>
+                <h2>78. 从蒸汽机到无人驾驶5｜谈谈自动驾驶创投过山车这8年</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/78 从蒸汽机到无人驾驶5谈谈自动驾驶创投过山车这8年.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/66f92da981cdab3a93e892a7?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/670099d36c7f817786da1e4a.png" alt="77. 并购重组会兴起吗？和陆复斌聊他隐蔽做全球并购这5年" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sat, 05 Oct 2024 01:43:46 GMT</span>
+                    <span>• ID: 670099d36c7f817786da1e4a</span>
+                </div>
+                <h2>77. 并购重组会兴起吗？和陆复斌聊他隐蔽做全球并购这5年</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/77 并购重组会兴起吗和陆复斌聊他隐蔽做全球并购这5年.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/670099d36c7f817786da1e4a?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/66f3763a2adfe48b833eff31.png" alt="76. 王小川返场谈o1与强化学习：摸到了一条从快思考走向慢思考的路" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Wed, 25 Sep 2024 10:00:00 GMT</span>
+                    <span>• ID: 66f3763a2adfe48b833eff31</span>
+                </div>
+                <h2>76. 王小川返场谈o1与强化学习：摸到了一条从快思考走向慢思考的路</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/76 王小川返场谈o1与强化学习摸到了一条从快思考走向慢思考的路.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/66f3763a2adfe48b833eff31?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/66eaac153a5ff0a0ca3c9a93.png" alt="75. 和OpenAI前研究员吴翼解读o1：吹响了开挖第二座金矿的号角" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Wed, 18 Sep 2024 10:31:48 GMT</span>
+                    <span>• ID: 66eaac153a5ff0a0ca3c9a93</span>
+                </div>
+                <h2>75. 和OpenAI前研究员吴翼解读o1：吹响了开挖第二座金矿的号角</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/75 和OpenAI前研究员吴翼解读o1吹响了开挖第二座金矿的号角.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/66eaac153a5ff0a0ca3c9a93?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/66e17e90bfd7110df4eb1599.png" alt="74. 从蒸汽机到无人驾驶4｜Waymo和它的对手们：我暗中考察了四个月" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Wed, 11 Sep 2024 23:30:00 GMT</span>
+                    <span>• ID: 66e17e90bfd7110df4eb1599</span>
+                </div>
+                <h2>74. 从蒸汽机到无人驾驶4｜Waymo和它的对手们：我暗中考察了四个月</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/74 从蒸汽机到无人驾驶4Waymo和它的对手们我暗中考察了四个月.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/66e17e90bfd7110df4eb1599?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/66d866f0f39a2201c069dccb.png" alt="73. AGI范式大转移：和广密预言草莓、OpenAI o1和self-play RL｜全球大模型季报4" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Thu, 05 Sep 2024 00:00:00 GMT</span>
+                    <span>• ID: 66d866f0f39a2201c069dccb</span>
+                </div>
+                <h2>73. AGI范式大转移：和广密预言草莓、OpenAI o1和self-play RL｜全球大模型季报4</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/73 AGI范式大转移和广密预言草莓OpenAI o1和self-play RL全球大模型季报4.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/66d866f0f39a2201c069dccb?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/66d5dc535a91beebb350d03b.png" alt="72. 从蒸汽机到无人驾驶3｜和孟醒聊特斯拉FSD进化史" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 02 Sep 2024 22:30:00 GMT</span>
+                    <span>• ID: 66d5dc535a91beebb350d03b</span>
+                </div>
+                <h2>72. 从蒸汽机到无人驾驶3｜和孟醒聊特斯拉FSD进化史</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/72 从蒸汽机到无人驾驶3和孟醒聊特斯拉FSD进化史.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/66d5dc535a91beebb350d03b?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/66bdb98233591c27be49e931.png" alt="71. 和楼天城聊聊Robotaxi和ACRush：“L2做得越厉害，离L4越远”" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Fri, 16 Aug 2024 00:00:00 GMT</span>
+                    <span>• ID: 66bdb98233591c27be49e931</span>
+                </div>
+                <h2>71. 和楼天城聊聊Robotaxi和ACRush：“L2做得越厉害，离L4越远”</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/71 和楼天城聊聊Robotaxi和ACRushL2做得越厉害离L4越远.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/66bdb98233591c27be49e931?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/6695032837236c546e4c2e0f.png" alt="70. 和何小鹏聊，FSD、“在血海游泳”、乱世中的英雄与狗熊" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Tue, 16 Jul 2024 03:30:00 GMT</span>
+                    <span>• ID: 6695032837236c546e4c2e0f</span>
+                </div>
+                <h2>70. 和何小鹏聊，FSD、“在血海游泳”、乱世中的英雄与狗熊</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/70 和何小鹏聊FSD在血海游泳乱世中的英雄与狗熊.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/6695032837236c546e4c2e0f?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/667774b3b6a84127299efd5a.png" alt="69. 口述全球大模型这半年：Perplexity突然火爆和尚未爆发的AI应用生态" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sun, 23 Jun 2024 01:04:50 GMT</span>
+                    <span>• ID: 667774b3b6a84127299efd5a</span>
+                </div>
+                <h2>69. 口述全球大模型这半年：Perplexity突然火爆和尚未爆发的AI应用生态</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/69 口述全球大模型这半年Perplexity突然火爆和尚未爆发的AI应用生态.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/667774b3b6a84127299efd5a?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/66671ad194977a26ef6b8ed6.png" alt="68. 和MiniMax天使投资人聊，MiniMax幕后故事和大模型资本扑克牌" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 10 Jun 2024 23:00:00 GMT</span>
+                    <span>• ID: 66671ad194977a26ef6b8ed6</span>
+                </div>
+                <h2>68. 和MiniMax天使投资人聊，MiniMax幕后故事和大模型资本扑克牌</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/68 和MiniMax天使投资人聊MiniMax幕后故事和大模型资本扑克牌.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/66671ad194977a26ef6b8ed6?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/6659b98a94977a26ef497a5c.png" alt="67. 谈谈黄仁勋搭建的组织系统：分布式操作系统，“就像一台GPU”" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Fri, 31 May 2024 11:50:33 GMT</span>
+                    <span>• ID: 6659b98a94977a26ef497a5c</span>
+                </div>
+                <h2>67. 谈谈黄仁勋搭建的组织系统：分布式操作系统，“就像一台GPU”</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/67 谈谈黄仁勋搭建的组织系统分布式操作系统就像一台GPU.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/6659b98a94977a26ef497a5c?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/664f2985c59d1e575733e1dd.png" alt="66. 和李志飞聊IPO、GPT-4o和你不知道的前沿科技创业的痛" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Thu, 23 May 2024 23:00:00 GMT</span>
+                    <span>• ID: 664f2985c59d1e575733e1dd</span>
+                </div>
+                <h2>66. 和李志飞聊IPO、GPT-4o和你不知道的前沿科技创业的痛</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/66 和李志飞聊IPOGPT-4o和你不知道的前沿科技创业的痛.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/664f2985c59d1e575733e1dd?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/66261c27200abebe6e7635af.png" alt="65. 风险投资的钥匙失灵了吗？和梦秋聊：蛰伏、更少人的游戏和啮齿动物" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 22 Apr 2024 23:00:00 GMT</span>
+                    <span>• ID: 66261c27200abebe6e7635af</span>
+                </div>
+                <h2>65. 风险投资的钥匙失灵了吗？和梦秋聊：蛰伏、更少人的游戏和啮齿动物</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/65 风险投资的钥匙失灵了吗和梦秋聊蛰伏更少人的游戏和啮齿动物.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/66261c27200abebe6e7635af?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/661f21075dae7932c6f821d8.png" alt="64. 和广密聊AGI大基建时代：电+芯片=产出智能" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Wed, 17 Apr 2024 10:00:00 GMT</span>
+                    <span>• ID: 661f21075dae7932c6f821d8</span>
+                </div>
+                <h2>64. 和广密聊AGI大基建时代：电+芯片=产出智能</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/64 和广密聊AGI大基建时代电芯片产出智能.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/661f21075dae7932c6f821d8?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/661159a2c891c06e739cb1bf.png" alt="63. 商业口述史：中资到海外买买买的大时代，以430亿美元并购先正达为最高潮" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sun, 07 Apr 2024 00:00:00 GMT</span>
+                    <span>• ID: 661159a2c891c06e739cb1bf</span>
+                </div>
+                <h2>63. 商业口述史：中资到海外买买买的大时代，以430亿美元并购先正达为最高潮</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/63 商业口述史中资到海外买买买的大时代以430亿美元并购先正达为最高潮.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/661159a2c891c06e739cb1bf?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/66090a2c1519139e4fa97f99.png" alt="62. 你们要的朱啸虎，来了" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 01 Apr 2024 00:00:00 GMT</span>
+                    <span>• ID: 66090a2c1519139e4fa97f99</span>
+                </div>
+                <h2>62. 你们要的朱啸虎，来了</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/62 你们要的朱啸虎来了.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/66090a2c1519139e4fa97f99?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/65f77b6e6764957079e5d8eb.png" alt="61. 和王小川聊再创业这一年：回应朱啸虎与中国AGI第三种可能" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sun, 17 Mar 2024 23:23:24 GMT</span>
+                    <span>• ID: 65f77b6e6764957079e5d8eb</span>
+                </div>
+                <h2>61. 和王小川聊再创业这一年：回应朱啸虎与中国AGI第三种可能</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/61 和王小川聊再创业这一年回应朱啸虎与中国AGI第三种可能.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/65f77b6e6764957079e5d8eb?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/65ed45842d96b6aa80cba888.png" alt="60. 与戴雨森和季逸超聊，一幅Sora的信息拼图和大模型淘汰赛" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 11 Mar 2024 04:00:00 GMT</span>
+                    <span>• ID: 65ed45842d96b6aa80cba888</span>
+                </div>
+                <h2>60. 与戴雨森和季逸超聊，一幅Sora的信息拼图和大模型淘汰赛</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/60 与戴雨森和季逸超聊一幅Sora的信息拼图和大模型淘汰赛.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/65ed45842d96b6aa80cba888?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/65e16b5b6144a933b1d968b5.png" alt="59. 和杨植麟聊大模型创业这一年：人类理想的增量、有概率的非共识和Sora" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Fri, 01 Mar 2024 10:00:00 GMT</span>
+                    <span>• ID: 65e16b5b6144a933b1d968b5</span>
+                </div>
+                <h2>59. 和杨植麟聊大模型创业这一年：人类理想的增量、有概率的非共识和Sora</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/59 和杨植麟聊大模型创业这一年人类理想的增量有概率的非共识和Sora.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/65e16b5b6144a933b1d968b5?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/65ba6f5b35dd8780ed5b2943.png" alt="58. 和吴晓波聊中国企业家小史：如果未来没有大生意，年轻人不如过自己喜欢的人生" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Thu, 01 Feb 2024 10:00:00 GMT</span>
+                    <span>• ID: 65ba6f5b35dd8780ed5b2943</span>
+                </div>
+                <h2>58. 和吴晓波聊中国企业家小史：如果未来没有大生意，年轻人不如过自己喜欢的人生</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/58 和吴晓波聊中国企业家小史如果未来没有大生意年轻人不如过自己喜欢的人生.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/65ba6f5b35dd8780ed5b2943?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/65b52f40513a776b57a9fba2.png" alt="57. 《繁花》真实版上海90年代：充满危险气息的黄河路和股市" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sat, 27 Jan 2024 23:30:00 GMT</span>
+                    <span>• ID: 65b52f40513a776b57a9fba2</span>
+                </div>
+                <h2>57. 《繁花》真实版上海90年代：充满危险气息的黄河路和股市</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/57 繁花真实版上海90年代充满危险气息的黄河路和股市.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/65b52f40513a776b57a9fba2?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/65a2c7226d045a7f5eee3e99.png" alt="56. 拼多多、名创优品崛起，是消费降级胜利吗？漫谈名创全球化之路" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Wed, 17 Jan 2024 11:00:00 GMT</span>
+                    <span>• ID: 65a2c7226d045a7f5eee3e99</span>
+                </div>
+                <h2>56. 拼多多、名创优品崛起，是消费降级胜利吗？漫谈名创全球化之路</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/56 拼多多名创优品崛起是消费降级胜利吗漫谈名创全球化之路.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/65a2c7226d045a7f5eee3e99?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/6596e0712e26fb993488b63b.png" alt="55. 与小Lin的线下活动｜不可控周期中，提高微小个体的生命质量" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Fri, 05 Jan 2024 10:00:00 GMT</span>
+                    <span>• ID: 6596e0712e26fb993488b63b</span>
+                </div>
+                <h2>55. 与小Lin的线下活动｜不可控周期中，提高微小个体的生命质量</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/55 与小Lin的线下活动不可控周期中提高微小个体的生命质量.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/6596e0712e26fb993488b63b?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/65910adb991e2ee60880f151.png" alt="54. 口述全球大模型这一年：人类千亿科学豪赌与参差的中美景观" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sun, 31 Dec 2023 06:31:53 GMT</span>
+                    <span>• ID: 65910adb991e2ee60880f151</span>
+                </div>
+                <h2>54. 口述全球大模型这一年：人类千亿科学豪赌与参差的中美景观</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/54 口述全球大模型这一年人类千亿科学豪赌与参差的中美景观.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/65910adb991e2ee60880f151?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/658811d96396a4645a14c58a.png" alt="53. 从萨特曼的宏大叙事，聊到赴中东掘金的中国人肖像" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sun, 24 Dec 2023 11:11:19 GMT</span>
+                    <span>• ID: 658811d96396a4645a14c58a</span>
+                </div>
+                <h2>53. 从萨特曼的宏大叙事，聊到赴中东掘金的中国人肖像</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/53 从萨特曼的宏大叙事聊到赴中东掘金的中国人肖像.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/658811d96396a4645a14c58a?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/657b220fcab6086ec1dc4d3e.png" alt="52.【职场人性】论嫉妒：人类最禁忌的情感，在职场里暗涌" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Fri, 15 Dec 2023 10:00:00 GMT</span>
+                    <span>• ID: 657b220fcab6086ec1dc4d3e</span>
+                </div>
+                <h2>52.【职场人性】论嫉妒：人类最禁忌的情感，在职场里暗涌</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/52职场人性论嫉妒人类最禁忌的情感在职场里暗涌.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/657b220fcab6086ec1dc4d3e?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/6576e784f6f2b065f0ef86c8.png" alt="51. 地缘政治与大国汽车：中国跃居第一出口国？别浪费大危机" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 11 Dec 2023 10:42:11 GMT</span>
+                    <span>• ID: 6576e784f6f2b065f0ef86c8</span>
+                </div>
+                <h2>51. 地缘政治与大国汽车：中国跃居第一出口国？别浪费大危机</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/51 地缘政治与大国汽车中国跃居第一出口国别浪费大危机.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/6576e784f6f2b065f0ef86c8?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/6571e10253c6ec9134048a7b.png" alt="50. 95后、00后创业者怎么样了？他们的生猛、高马斯克值与现实" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Thu, 07 Dec 2023 22:30:00 GMT</span>
+                    <span>• ID: 6571e10253c6ec9134048a7b</span>
+                </div>
+                <h2>50. 95后、00后创业者怎么样了？他们的生猛、高马斯克值与现实</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/50 95后00后创业者怎么样了他们的生猛高马斯克值与现实.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/6571e10253c6ec9134048a7b?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/656602f236f7c4e74efb1cd1.png" alt="49. 闲话蔚小理往事：大佬、出牌、生死时局【汽车史话番外】" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Tue, 28 Nov 2023 23:00:00 GMT</span>
+                    <span>• ID: 656602f236f7c4e74efb1cd1</span>
+                </div>
+                <h2>49. 闲话蔚小理往事：大佬、出牌、生死时局【汽车史话番外】</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/49 闲话蔚小理往事大佬出牌生死时局汽车史话番外.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/656602f236f7c4e74efb1cd1?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/655d3353f10bbce635fbe859.png" alt="48. OpenAI的权力游戏：脸谱、硅谷精英政治与讽刺意味" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Tue, 21 Nov 2023 22:46:41 GMT</span>
+                    <span>• ID: 655d3353f10bbce635fbe859</span>
+                </div>
+                <h2>48. OpenAI的权力游戏：脸谱、硅谷精英政治与讽刺意味</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/48 OpenAI的权力游戏脸谱硅谷精英政治与讽刺意味.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/655d3353f10bbce635fbe859?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/65555d8ac9e7cfe025b39e78.png" alt="47. 接班百亿基金的琐碎小事：徐小平和他的门徒" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Thu, 16 Nov 2023 00:08:41 GMT</span>
+                    <span>• ID: 65555d8ac9e7cfe025b39e78</span>
+                </div>
+                <h2>47. 接班百亿基金的琐碎小事：徐小平和他的门徒</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/47 接班百亿基金的琐碎小事徐小平和他的门徒.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/65555d8ac9e7cfe025b39e78?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/654f7b988fb8b597a24f3c39.png" alt="46. 失去逍遥子的第一个双十一：诡计、大混战与小阳谋" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sat, 11 Nov 2023 13:03:19 GMT</span>
+                    <span>• ID: 654f7b988fb8b597a24f3c39</span>
+                </div>
+                <h2>46. 失去逍遥子的第一个双十一：诡计、大混战与小阳谋</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/46 失去逍遥子的第一个双十一诡计大混战与小阳谋.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/654f7b988fb8b597a24f3c39?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/65492316d4c94bc46a0041f3.png" alt="45. 漫谈宝洁：隐藏在186年消费品王国里的规则和秘密" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 06 Nov 2023 23:00:00 GMT</span>
+                    <span>• ID: 65492316d4c94bc46a0041f3</span>
+                </div>
+                <h2>45. 漫谈宝洁：隐藏在186年消费品王国里的规则和秘密</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/45 漫谈宝洁隐藏在186年消费品王国里的规则和秘密.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/65492316d4c94bc46a0041f3?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/653cad7a0255cd89fd3421fe.png" alt="44. 谈诺贝尔经济奖与40+消失在黄金阶梯上的女人" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sat, 28 Oct 2023 06:43:03 GMT</span>
+                    <span>• ID: 653cad7a0255cd89fd3421fe</span>
+                </div>
+                <h2>44. 谈诺贝尔经济奖与40+消失在黄金阶梯上的女人</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/44 谈诺贝尔经济奖与40消失在黄金阶梯上的女人.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/653cad7a0255cd89fd3421fe?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/6535560498b6450e1ca40c66.png" alt="43.【汽车史话03】从“盛产管理大师”的通用汽车，看美式车企百年荣辱" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sun, 22 Oct 2023 17:04:02 GMT</span>
+                    <span>• ID: 6535560498b6450e1ca40c66</span>
+                </div>
+                <h2>43.【汽车史话03】从“盛产管理大师”的通用汽车，看美式车企百年荣辱</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/43汽车史话03从盛产管理大师的通用汽车看美式车企百年荣辱.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/6535560498b6450e1ca40c66?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/652e541c6b1a492512c3f19b.png" alt="42.【汽车史话02】集权者福特与全球第二畅销T型车的衰落" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Wed, 18 Oct 2023 23:30:00 GMT</span>
+                    <span>• ID: 652e541c6b1a492512c3f19b</span>
+                </div>
+                <h2>42.【汽车史话02】集权者福特与全球第二畅销T型车的衰落</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/42汽车史话02集权者福特与全球第二畅销T型车的衰落.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/652e541c6b1a492512c3f19b?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/652b84c149f5d02b0d40d654.png" alt="41.【汽车史话01】世界上第一辆燃油车、女车手和慈禧太后" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sun, 15 Oct 2023 16:00:00 GMT</span>
+                    <span>• ID: 652b84c149f5d02b0d40d654</span>
+                </div>
+                <h2>41.【汽车史话01】世界上第一辆燃油车、女车手和慈禧太后</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/41汽车史话01世界上第一辆燃油车女车手和慈禧太后.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/652b84c149f5d02b0d40d654?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/6514580a0432a31578a1f309.png" alt="40. 和美国科技界人士聊硅谷AI的冷与热：第二波浪潮拉开帷幕" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Wed, 27 Sep 2023 16:27:53 GMT</span>
+                    <span>• ID: 6514580a0432a31578a1f309</span>
+                </div>
+                <h2>40. 和美国科技界人士聊硅谷AI的冷与热：第二波浪潮拉开帷幕</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/40 和美国科技界人士聊硅谷AI的冷与热第二波浪潮拉开帷幕.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/6514580a0432a31578a1f309?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/65097ffa5c88d241264b39cb.png" alt="39. 对凯文·凯利的50问：垄断者与国界、大富翁与人生" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Tue, 19 Sep 2023 11:03:20 GMT</span>
+                    <span>• ID: 65097ffa5c88d241264b39cb</span>
+                </div>
+                <h2>39. 对凯文·凯利的50问：垄断者与国界、大富翁与人生</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/39 对凯文凯利的50问垄断者与国界大富翁与人生.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/65097ffa5c88d241264b39cb?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/64e1ceb13fa4090b74bf8f2c.png" alt="38. 和软银愿景原GP聊聊，大模型全球降温后，人工智能何去何从" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sun, 20 Aug 2023 16:00:00 GMT</span>
+                    <span>• ID: 64e1ceb13fa4090b74bf8f2c</span>
+                </div>
+                <h2>38. 和软银愿景原GP聊聊，大模型全球降温后，人工智能何去何从</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/38 和软银愿景原GP聊聊大模型全球降温后人工智能何去何从.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/64e1ceb13fa4090b74bf8f2c?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/64dccd4a3fa4090b746dcd19.png" alt="37. 小冰李笛讲点真心话：只做大模型不追求商业模式是很难生存的" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Wed, 16 Aug 2023 13:21:13 GMT</span>
+                    <span>• ID: 64dccd4a3fa4090b746dcd19</span>
+                </div>
+                <h2>37. 小冰李笛讲点真心话：只做大模型不追求商业模式是很难生存的</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/37 小冰李笛讲点真心话只做大模型不追求商业模式是很难生存的.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/64dccd4a3fa4090b746dcd19?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/64d8aae8e490c5dee5500014.png" alt="36.【做个生意吧！】跳向后海的年轻人、酒精和下沉年代" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sun, 13 Aug 2023 10:05:27 GMT</span>
+                    <span>• ID: 64d8aae8e490c5dee5500014</span>
+                </div>
+                <h2>36.【做个生意吧！】跳向后海的年轻人、酒精和下沉年代</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/36做个生意吧跳向后海的年轻人酒精和下沉年代.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/64d8aae8e490c5dee5500014?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/64cfbe9cf50b650b28230550.png" alt="35. 200位GP赶去中东募资？聊聊沙漠上的白袍、主权基金和金钱王国" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 07 Aug 2023 07:00:00 GMT</span>
+                    <span>• ID: 64cfbe9cf50b650b28230550</span>
+                </div>
+                <h2>35. 200位GP赶去中东募资？聊聊沙漠上的白袍、主权基金和金钱王国</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/35 200位GP赶去中东募资聊聊沙漠上的白袍主权基金和金钱王国.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/64cfbe9cf50b650b28230550?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/64c697a8e8176c3ff8134366.png" alt="34. 被忽视的中腰部公司活得还好吗？他们的欲望、挣扎与天命" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 31 Jul 2023 07:00:00 GMT</span>
+                    <span>• ID: 64c697a8e8176c3ff8134366</span>
+                </div>
+                <h2>34. 被忽视的中腰部公司活得还好吗？他们的欲望、挣扎与天命</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/34 被忽视的中腰部公司活得还好吗他们的欲望挣扎与天命.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/64c697a8e8176c3ff8134366?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/64b7670cd0844ea812f857fd.png" alt="33.【职场人性】企业内斗，究竟在斗什么？" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Wed, 19 Jul 2023 09:00:00 GMT</span>
+                    <span>• ID: 64b7670cd0844ea812f857fd</span>
+                </div>
+                <h2>33.【职场人性】企业内斗，究竟在斗什么？</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/33职场人性企业内斗究竟在斗什么.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/64b7670cd0844ea812f857fd?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/64ab80760c9873af30c3beb4.png" alt="32. 第一个把查理·芒格引入中国的人和出版风云" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 10 Jul 2023 08:00:00 GMT</span>
+                    <span>• ID: 64ab80760c9873af30c3beb4</span>
+                </div>
+                <h2>32. 第一个把查理·芒格引入中国的人和出版风云</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/32 第一个把查理芒格引入中国的人和出版风云.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/64ab80760c9873af30c3beb4?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/64a2d07a63a61044f4235c84.png" alt="31.【趋势2023】和老范从退潮的内容投资谈起" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 03 Jul 2023 13:43:21 GMT</span>
+                    <span>• ID: 64a2d07a63a61044f4235c84</span>
+                </div>
+                <h2>31.【趋势2023】和老范从退潮的内容投资谈起</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/31趋势2023和老范从退潮的内容投资谈起.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/64a2d07a63a61044f4235c84?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/649d3dfdf5604aa55e285258.png" alt="30.【职场人性】情商含量越高，公司越平庸？" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Thu, 29 Jun 2023 08:16:59 GMT</span>
+                    <span>• ID: 649d3dfdf5604aa55e285258</span>
+                </div>
+                <h2>30.【职场人性】情商含量越高，公司越平庸？</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/30职场人性情商含量越高公司越平庸.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/649d3dfdf5604aa55e285258?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/6486db416752b5f9de89b8f9.png" alt="29. 逆全球化思潮来势汹汹，外企CEO何故密集访华？" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 12 Jun 2023 08:45:52 GMT</span>
+                    <span>• ID: 6486db416752b5f9de89b8f9</span>
+                </div>
+                <h2>29. 逆全球化思潮来势汹汹，外企CEO何故密集访华？</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/29 逆全球化思潮来势汹汹外企CEO何故密集访华.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/6486db416752b5f9de89b8f9?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/6480b8cf53a5e5ea14237ceb.png" alt="28. 和真格刘元聊聊，黑客松复兴、AI狂欢中，怎么夹杂着一丝朦胧的忧伤" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Wed, 07 Jun 2023 23:30:00 GMT</span>
+                    <span>• ID: 6480b8cf53a5e5ea14237ceb</span>
+                </div>
+                <h2>28. 和真格刘元聊聊，黑客松复兴、AI狂欢中，怎么夹杂着一丝朦胧的忧伤</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/28 和真格刘元聊聊黑客松复兴AI狂欢中怎么夹杂着一丝朦胧的忧伤.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/6480b8cf53a5e5ea14237ceb?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/6478d3471672628240acd2fe.png" alt="27. 英文播客：和深度学习奠基人聊聊大脑、模型和人类的爱" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Fri, 02 Jun 2023 00:00:00 GMT</span>
+                    <span>• ID: 6478d3471672628240acd2fe</span>
+                </div>
+                <h2>27. 英文播客：和深度学习奠基人聊聊大脑、模型和人类的爱</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/27 英文播客和深度学习奠基人聊聊大脑模型和人类的爱.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/6478d3471672628240acd2fe?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/646b78601672628240c2d822.png" alt="26. 令德国人惊吓的上海车展：一幅当代汽车众生图" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Tue, 23 May 2023 00:00:00 GMT</span>
+                    <span>• ID: 646b78601672628240c2d822</span>
+                </div>
+                <h2>26. 令德国人惊吓的上海车展：一幅当代汽车众生图</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/26 令德国人惊吓的上海车展一幅当代汽车众生图.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/646b78601672628240c2d822?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/646325d2306513184c18d3bf.png" alt="25. OpenAI开源、亚马逊新动作，全球大模型格局走向何方" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Tue, 16 May 2023 06:42:25 GMT</span>
+                    <span>• ID: 646325d2306513184c18d3bf</span>
+                </div>
+                <h2>25. OpenAI开源、亚马逊新动作，全球大模型格局走向何方</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/25 OpenAI开源亚马逊新动作全球大模型格局走向何方.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/646325d2306513184c18d3bf?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/645dc2d17d934b85054c0fc9.png" alt="24.【趋势2023】从北森IPO看充满挑战的中国企服这两年" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Fri, 12 May 2023 10:00:00 GMT</span>
+                    <span>• ID: 645dc2d17d934b85054c0fc9</span>
+                </div>
+                <h2>24.【趋势2023】从北森IPO看充满挑战的中国企服这两年</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/24趋势2023从北森IPO看充满挑战的中国企服这两年.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/645dc2d17d934b85054c0fc9?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/6443c2c7a79cc814702cff5f.png" alt="23. 和傅盛从这场伟大的AI变革，谈到创业、恩怨和心性" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sat, 22 Apr 2023 11:19:34 GMT</span>
+                    <span>• ID: 6443c2c7a79cc814702cff5f</span>
+                </div>
+                <h2>23. 和傅盛从这场伟大的AI变革，谈到创业、恩怨和心性</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/23 和傅盛从这场伟大的AI变革谈到创业恩怨和心性.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/6443c2c7a79cc814702cff5f?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/643c2af19361a4e7c3b4d2f8.png" alt="22. 要做中国OpenAI？李志飞劝各位同仁冷静点" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sun, 16 Apr 2023 17:05:52 GMT</span>
+                    <span>• ID: 643c2af19361a4e7c3b4d2f8</span>
+                </div>
+                <h2>22. 要做中国OpenAI？李志飞劝各位同仁冷静点</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/22 要做中国OpenAI李志飞劝各位同仁冷静点.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/643c2af19361a4e7c3b4d2f8?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/6430e7c89361a4e7c3f586f0.png" alt="21. 投资人视角下的大模型和市场真实水温｜和梦秋聊ChatGPT" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sat, 08 Apr 2023 04:04:22 GMT</span>
+                    <span>• ID: 6430e7c89361a4e7c3f586f0</span>
+                </div>
+                <h2>21. 投资人视角下的大模型和市场真实水温｜和梦秋聊ChatGPT</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/21 投资人视角下的大模型和市场真实水温和梦秋聊ChatGPT.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/6430e7c89361a4e7c3f586f0?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/64187aed8aca9099d7dafbb3.png" alt="20. The Information前记者空降巴西，她的拉美商业游记" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Tue, 21 Mar 2023 00:00:00 GMT</span>
+                    <span>• ID: 64187aed8aca9099d7dafbb3</span>
+                </div>
+                <h2>20. The Information前记者空降巴西，她的拉美商业游记</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/20 The Information前记者空降巴西她的拉美商业游记.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/64187aed8aca9099d7dafbb3?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/64119d47d94bb094db94bb0a.png" alt="19. 硅谷银行危机未结束：未来风险传导的3个可能" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Wed, 15 Mar 2023 10:26:14 GMT</span>
+                    <span>• ID: 64119d47d94bb094db94bb0a</span>
+                </div>
+                <h2>19. 硅谷银行危机未结束：未来风险传导的3个可能</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/19 硅谷银行危机未结束未来风险传导的3个可能.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/64119d47d94bb094db94bb0a?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/640f5399acc110612a2c5c5f.png" alt="18. 商业口述史：从美国往事，到Google输掉OpenAI第一局" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Tue, 14 Mar 2023 00:00:00 GMT</span>
+                    <span>• ID: 640f5399acc110612a2c5c5f</span>
+                </div>
+                <h2>18. 商业口述史：从美国往事，到Google输掉OpenAI第一局</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/18 商业口述史从美国往事到Google输掉OpenAI第一局.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/640f5399acc110612a2c5c5f?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/64018b45269dda89294290a8.png" alt="17.【趋势2023】沉闷的港股会好吗、富豪的家办与苦恼" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Fri, 03 Mar 2023 10:00:00 GMT</span>
+                    <span>• ID: 64018b45269dda89294290a8</span>
+                </div>
+                <h2>17.【趋势2023】沉闷的港股会好吗、富豪的家办与苦恼</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/17趋势2023沉闷的港股会好吗富豪的家办与苦恼.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/64018b45269dda89294290a8?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/63edf8cee99bdef7d3d8b2e6.png" alt="16.【趋势2023】那些挣到钱、消失的互联网中高层去哪了" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Thu, 16 Feb 2023 09:35:08 GMT</span>
+                    <span>• ID: 63edf8cee99bdef7d3d8b2e6</span>
+                </div>
+                <h2>16.【趋势2023】那些挣到钱、消失的互联网中高层去哪了</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/16趋势2023那些挣到钱消失的互联网中高层去哪了.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/63edf8cee99bdef7d3d8b2e6?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/63e860560d7e8eaa726c8544.png" alt="15. 到美利坚去创业吧" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 13 Feb 2023 00:00:00 GMT</span>
+                    <span>• ID: 63e860560d7e8eaa726c8544</span>
+                </div>
+                <h2>15. 到美利坚去创业吧</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/15 到美利坚去创业吧.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/63e860560d7e8eaa726c8544?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/63d8e5770d7e8eaa72ab8527.png" alt="14. 香港的语言政策、暧昧和青年迷思" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Tue, 31 Jan 2023 09:55:01 GMT</span>
+                    <span>• ID: 63d8e5770d7e8eaa72ab8527</span>
+                </div>
+                <h2>14. 香港的语言政策、暧昧和青年迷思</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/14 香港的语言政策暧昧和青年迷思.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/63d8e5770d7e8eaa72ab8527?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/63caab586bcfd94102755c14.png" alt="13. 邮轮小史，去寻找海面上的乌托邦" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Fri, 20 Jan 2023 14:55:19 GMT</span>
+                    <span>• ID: 63caab586bcfd94102755c14</span>
+                </div>
+                <h2>13. 邮轮小史，去寻找海面上的乌托邦</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/13 邮轮小史去寻找海面上的乌托邦.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/63caab586bcfd94102755c14?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/63c526d2fabece0ce80c4ded.png" alt="12. 和黄宇翔聊东南亚另5国：小国的扈从和对冲" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 16 Jan 2023 10:28:33 GMT</span>
+                    <span>• ID: 63c526d2fabece0ce80c4ded</span>
+                </div>
+                <h2>12. 和黄宇翔聊东南亚另5国：小国的扈从和对冲</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/12 和黄宇翔聊东南亚另5国小国的扈从和对冲.mp3" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/63c526d2fabece0ce80c4ded?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/63bae1fa92f7bae63bec1898.png" alt="11. 新加坡的淘金热和政商环境" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 09 Jan 2023 00:30:00 GMT</span>
+                    <span>• ID: 63bae1fa92f7bae63bec1898</span>
+                </div>
+                <h2>11. 新加坡的淘金热和政商环境</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/11 新加坡的淘金热和政商环境.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/63bae1fa92f7bae63bec1898?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/63afc5b1e7ab859986035adc.png" alt="10. 加州土著谈硅谷精神与职场：You can be totally weird!" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sat, 31 Dec 2022 05:16:31 GMT</span>
+                    <span>• ID: 63afc5b1e7ab859986035adc</span>
+                </div>
+                <h2>10. 加州土著谈硅谷精神与职场：You can be totally weird!</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/10 加州土著谈硅谷精神与职场You can be totally weird.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/63afc5b1e7ab859986035adc?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/63ae9664e7ab859986035a3d.png" alt="9. 加更英文原声版：口述一部硅谷风投史" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Fri, 30 Dec 2022 07:42:27 GMT</span>
+                    <span>• ID: 63ae9664e7ab859986035a3d</span>
+                </div>
+                <h2>9. 加更英文原声版：口述一部硅谷风投史</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/9 加更英文原声版口述一部硅谷风投史.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/63ae9664e7ab859986035a3d?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/63a9279f9acee6cd2f84deef.png" alt="8. 和畅销书作家马拉比聊《The Power Law》：硅谷风投的起源、秘密和大人物肖像" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 26 Dec 2022 04:48:30 GMT</span>
+                    <span>• ID: 63a9279f9acee6cd2f84deef</span>
+                </div>
+                <h2>8. 和畅销书作家马拉比聊《The Power Law》：硅谷风投的起源、秘密和大人物肖像</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/8 和畅销书作家马拉比聊The Power Law硅谷风投的起源秘密和大人物肖像.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/63a9279f9acee6cd2f84deef?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/638086e17105b234344c0fd9.png" alt="7. 和谈婧聊：硅谷冻卵历险记和Web3环球旅行" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Fri, 25 Nov 2022 09:12:00 GMT</span>
+                    <span>• ID: 638086e17105b234344c0fd9</span>
+                </div>
+                <h2>7. 和谈婧聊：硅谷冻卵历险记和Web3环球旅行</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/7 和谈婧聊硅谷冻卵历险记和Web3环球旅行.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/638086e17105b234344c0fd9?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/637aefe35dbc72a30cc3448f.png" alt="6. 显微镜下的硅谷大裁员：一笔笔现实经济账" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 21 Nov 2022 03:26:26 GMT</span>
+                    <span>• ID: 637aefe35dbc72a30cc3448f</span>
+                </div>
+                <h2>6. 显微镜下的硅谷大裁员：一笔笔现实经济账</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/6 显微镜下的硅谷大裁员一笔笔现实经济账.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/637aefe35dbc72a30cc3448f?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/636fb238a5004aa3aa57144b.png" alt="5. 和黄宇翔聊东南亚6国：政治、杀戮和国父" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Sat, 12 Nov 2022 14:48:22 GMT</span>
+                    <span>• ID: 636fb238a5004aa3aa57144b</span>
+                </div>
+                <h2>5. 和黄宇翔聊东南亚6国：政治、杀戮和国父</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/5 和黄宇翔聊东南亚6国政治杀戮和国父.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/636fb238a5004aa3aa57144b?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/634e57d59186d4e4c46a13fc.png" alt="4.【到全世界创业生活】寻访越南：最后一个待开掘的儒家社会" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Tue, 18 Oct 2022 07:37:56 GMT</span>
+                    <span>• ID: 634e57d59186d4e4c46a13fc</span>
+                </div>
+                <h2>4.【到全世界创业生活】寻访越南：最后一个待开掘的儒家社会</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/4到全世界创业生活寻访越南最后一个待开掘的儒家社会.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/634e57d59186d4e4c46a13fc?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/6344364e2a992d56e91e5c29.png" alt="3. 宇航员与机器人：漫谈深邃浪漫的ROBOT新知" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 10 Oct 2022 15:12:13 GMT</span>
+                    <span>• ID: 6344364e2a992d56e91e5c29</span>
+                </div>
+                <h2>3. 宇航员与机器人：漫谈深邃浪漫的ROBOT新知</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/3 宇航员与机器人漫谈深邃浪漫的ROBOT新知.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/6344364e2a992d56e91e5c29?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/633a8822e67030aadb38e944.png" alt="2. 和曹巍聊聊马斯克、机器人恐怖谷和《西部世界》" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 03 Oct 2022 06:58:41 GMT</span>
+                    <span>• ID: 633a8822e67030aadb38e944</span>
+                </div>
+                <h2>2. 和曹巍聊聊马斯克、机器人恐怖谷和《西部世界》</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/2 和曹巍聊聊马斯克机器人恐怖谷和西部世界.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/633a8822e67030aadb38e944?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/62cc4eb0fa15142e17251617.png" alt="1. 和投资人梦秋聊聊加州、投资寒潮和林黛玉" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 11 Jul 2022 16:24:15 GMT</span>
+                    <span>• ID: 62cc4eb0fa15142e17251617</span>
+                </div>
+                <h2>1. 和投资人梦秋聊聊加州、投资寒潮和林黛玉</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/1 和投资人梦秋聊聊加州投资寒潮和林黛玉.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/62cc4eb0fa15142e17251617?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/62822cc708edef34929ecdcb.png" alt="串台《硅谷101》｜TikTok如何在Facebook眼皮底下成长起来？" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Mon, 16 May 2022 10:51:50 GMT</span>
+                    <span>• ID: 62822cc708edef34929ecdcb</span>
+                </div>
+                <h2>串台《硅谷101》｜TikTok如何在Facebook眼皮底下成长起来？</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/串台硅谷101TikTok如何在Facebook眼皮底下成长起来.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/62822cc708edef34929ecdcb?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/6272ac41bd03134a5aea3fbe.png" alt="《TikTok内幕：张一鸣的巨浪征途》音频版（下集）" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Thu, 05 May 2022 00:00:00 GMT</span>
+                    <span>• ID: 6272ac41bd03134a5aea3fbe</span>
+                </div>
+                <h2>《TikTok内幕：张一鸣的巨浪征途》音频版（下集）</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/TikTok内幕张一鸣的巨浪征途音频版下集.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/6272ac41bd03134a5aea3fbe?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="episode-card">
+            <div class="cover-wrapper"><img src="downloads/images/626b5bf23e8abf901a68d725.png" alt="《TikTok内幕：张一鸣的巨浪征途》音频版（上集）" class="cover-img" loading="lazy"></div>
+            <div class="content">
+                <div class="meta-row">
+                    <span class="date-badge">Fri, 29 Apr 2022 03:30:56 GMT</span>
+                    <span>• ID: 626b5bf23e8abf901a68d725</span>
+                </div>
+                <h2>《TikTok内幕：张一鸣的巨浪征途》音频版（上集）</h2>
+                
+             <div class="player-wrapper">
+                <audio controls preload="none">
+                    <source src="downloads/TikTok内幕张一鸣的巨浪征途音频版上集.m4a" type="audio/mp4">
+                    Your browser does not support the audio element.
+                </audio>
+             </div>
+             
+                <div class="actions">
+                    <a href="https://www.xiaoyuzhoufm.com/episode/626b5bf23e8abf901a68d725?utm_source=rss" target="_blank" class="btn">
+                        <span>🔗 小宇宙原网页</span>
+                    </a>
+                    <!-- Placeholder for future features like transcript -->
+                    <a href="#" class="btn" style="pointer-events:none; opacity:0.5;">
+                        <span>📝 Show Notes</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        </div>
+    </div>
+</body>
+</html>

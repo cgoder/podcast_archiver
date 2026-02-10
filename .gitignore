@@ -1,0 +1,6 @@
+downloads/
+.ai_memory/
+__pycache__/
+*.pyc
+.env
+.DS_Store
